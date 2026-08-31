@@ -1,0 +1,13 @@
+{
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://ismcshwfejgqawasinep.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_0fvodPI4KdJ_yTz2DT_iBQ_zpJ2Ephb",
+    "SUPABASE_SERVICE_ROLE_KEY": "@supabase-service-role-key",
+    "VITE_SUPABASE_URL": "https://ismcshwfejgqawasinep.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "sb_publishable_0fvodPI4KdJ_yTz2DT_iBQ_zpJ2Ephb",
+    "VITE_GOOGLE_CLIENT_ID": "1065078894672-rmp5kp8vfjns5rn9kp5psfp16g691043.apps.googleusercontent.com",
+    "VITE_GOOGLE_AUTH_PROXY": "https://designarena.ai/auth/google/callback",
+    "FULLSTACK_PROJECT_REF": "ismcshwfejgqawasinep",
+    "FULLSTACK_RESTORE_API_URL": "https://designarena.ai/api/fullstack-restore"
+  }
+}
